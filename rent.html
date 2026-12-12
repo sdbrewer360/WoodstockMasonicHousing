@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rent &amp; FAQ | Woodstock Masonic Senior's Complex</title>
+  <meta name="description" content="How rent is calculated at Woodstock Masonic Housing: 30% of net T4 income, divided by 12, minus $83 heat assistance, plus satellite TV. Common questions about the complex.">
+  <link rel="icon" href="assets/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="tel:+15062454665">Call (506) 245-4665</a>
+      <a href="mailto:woodstockmasonichousing@gmail.com">woodstockmasonichousing@gmail.com</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.png" width="318" height="344" alt="">
+        <span>
+          <span class="brand-name">Woodstock Masonic Senior's Complex</span>
+          <span class="brand-place">121 Bridge Street, Woodstock, NB</span>
+        </span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; History</a></li>
+          <li><a href="rent.html" aria-current="page">Rent &amp; FAQ</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap prose">
+      <h1>Rent &amp; common questions</h1>
+      <p class="lede">Rent is based on income. Each year the Board confirms the amount with the tenant, using the net income on the T4. The figure below is an estimate from the published formula, not a final rent.</p>
+
+      <h2>How the rent is worked out</h2>
+      <p>Tenants pay their own electricity and their own telephone, directly to NB Power and the phone company. Because heat is electric, the formula subtracts a heat assistance amount from the rent. Satellite TV is then added. Shaw provides that service, and tenants do not get a separate bill for the basic package.</p>
+      <p>Lawn care, snowplowing, laundry, and building maintenance are included. They are not extra charges.</p>
+
+      <div class="formula">
+        <p><strong>The published formula</strong></p>
+        <ol>
+          <li>Start with net income from the T4 for the year.</li>
+          <li>Multiply by 30%.</li>
+          <li>Divide by 12.</li>
+          <li>Subtract $83 for heat assistance.</li>
+          <li>Add the satellite TV amount. That total is the monthly rent.</li>
+        </ol>
+      </div>
+
+      <!--
+        SATELLITE TV AMOUNT — please confirm.
+        The old website rent page added $40.
+        The 2016 rent calculation PDF adds $35.
+        The estimator below offers both. The $40 choice is selected
+        when the page opens. After you confirm the current amount,
+        you can delete the other choice in this form.
+        The numbers the calculator uses are:
+          data-percent="30"
+          data-heat="83"
+          and the radio values 40 and 35.
+      -->
+      <form id="rent-estimator" class="estimator" data-percent="30" data-heat="83">
+        <h2>Rent estimator</h2>
+        <p>This is an estimate only. It uses the formula above. The Board confirms the real rent from your T4.</p>
+
+        <div class="field">
+          <label for="net-income">Net income from your T4, for the year</label>
+          <input id="net-income" name="net-income" type="number" inputmode="decimal" min="0" step="0.01" placeholder="For example, 20000">
+        </div>
+
+        <fieldset class="choices">
+          <legend>Satellite TV amount used in this estimate</legend>
+          <label class="choice">
+            <input type="radio" name="satellite" value="40" checked>
+            <span>$40 — the amount on the old website rent page</span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="satellite" value="35">
+            <span>$35 — the amount on the 2016 rent calculation PDF</span>
+          </label>
+        </fieldset>
+
+        <button class="button" type="submit">Calculate</button>
+        <div id="rent-result" class="estimate" aria-live="polite">
+          <p>Enter a net income above to see an estimate.</p>
+        </div>
+        <p class="note">The two satellite amounts differ by $5 a month. Please call us if you need the figure the Board is using today. The paper form is the record that gets signed.</p>
+      </form>
+
+      <h2>Paper copies</h2>
+      <ul class="doc-links">
+        <li><a class="button" href="assets/docs/rent-calculation.pdf">Download the rent calculation form (PDF)</a></li>
+        <li><a class="button secondary" href="assets/docs/tenant-handbook.pdf">Download the Tenant Handbook (PDF)</a></li>
+      </ul>
+      <p class="note">The rent calculation PDF is the 2016 form. It uses $35 for satellite TV. The 2021 Tenant Handbook is the current booklet for residents. Some phone numbers printed in that booklet are out of date. For a question, call Steven Brewer at <a href="tel:+15062454665">(506) 245-4665</a>.</p>
+
+      <h2>Common questions</h2>
+      <p>Woodstock Masons are very proud of their Senior Complex. If you have a question, use the <a href="contact.html">contact page</a> and a reply will be forwarded to you.</p>
+
+      <div class="faq">
+        <article>
+          <h2>How long is the wait list?</h2>
+          <p>The number of persons on the list can vary from a few to many. When a person applies, they are numbered according to the date their application is received. When a vacancy becomes available, applicants waiting the longest are contacted first. It is not uncommon for people to indicate at that time they no longer wish to have their name on the list, they have moved out of the area or made other arrangements, the phone number on file is no longer in service, they wish to remain in their current residence and not ready to move at this time, and so on. In other words, one may go through ten names and not find an applicant ready to move at that time.</p>
+        </article>
+
+        <article>
+          <h2>Does the complex have internet or Wi-Fi?</h2>
+          <p>The facility has Bell Aliant wireless Wi-Fi in addition to Rogers wiring. Shaw satellite service is provided for each unit as part of the monthly rent. Each tenant is responsible for selecting the service they prefer.</p>
+        </article>
+
+        <article>
+          <h2>Is the mail delivered to the complex?</h2>
+          <p>No. Mail service is provided at the local post office.</p>
+        </article>
+
+        <article>
+          <h2>Is a health service available at the complex?</h2>
+          <p>No. The complex is a seniors' complex, not a nursing home. If a person requires health support such as a homemaker, these arrangements are made by each tenant.</p>
+        </article>
+
+        <article>
+          <h2>Is the complex wheelchair accessible?</h2>
+          <p>The building is one floor. There is no curb from the building sidewalk to the paved parking lot. All units were designed to be accessibility friendly. Photos of the hallways, which have handrails, are in the <a href="gallery.html">gallery</a>.</p>
+        </article>
+
+        <article>
+          <h2>Who can live here?</h2>
+          <ul class="checklist">
+            <li>This complex is for seniors only. The minimum age is 60 years.</li>
+            <li>You do not need to be a Mason to be considered as a resident.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h2>What does each apartment include?</h2>
+          <ul class="checklist">
+            <li>The complex consists of nine one-bedroom units and one two-bedroom unit.</li>
+            <li>Each unit has its own stove, refrigerator, and vertical blinds for both the living room and bedroom or bedrooms.</li>
+            <li>Satellite TV receivers are supplied for each unit.</li>
+            <li>Safety grab bars are in the washroom, and pull-alarm systems are in the bedroom and washroom in the event the resident requires assistance.</li>
+            <li>Each unit has its own smoke detector and alarm system, in addition to the building system.</li>
+            <li>The main entry door can only be opened with a key, or when the tenant pushes a button located in their unit to permit guests to enter the complex.</li>
+            <li>A storage room is in each unit, and the complex has a larger storage area for all tenants. Each unit has its own air-exchange system.</li>
+            <li>Two split air systems provide heat and air conditioning to all areas of the building. The units are heated with electric thermostat-controlled baseboard heaters.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h2>What else is provided?</h2>
+          <ul class="checklist">
+            <li>A furnished common room is available for all tenants.</li>
+            <li>The laundry room has its own washer and dryer at no cost to the residents.</li>
+            <li>The parking lot has electrical outlets for plugging your vehicle in during the winter. Power to these outlets is controlled with an electrical switch in each unit.</li>
+            <li>Lawn care, snowplowing, and building maintenance are provided at no cost to the residents.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h2>What are residents expected to do?</h2>
+          <ul class="checklist">
+            <li>Each resident is responsible for keeping the interior of their unit clean and free of fire-hazard material.</li>
+            <li>Residents are not permitted to have pets. The Tenant Handbook allows an aquarium no larger than 20 gallons, and small birds such as budgies and parakeets. Dogs, cats, and other pets are not permitted.</li>
+            <li>The building is a no-smoking seniors' complex.</li>
+          </ul>
+        </article>
+      </div>
+
+      <p><a class="button" href="apply.html">Apply for an apartment</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Woodstock Masonic Housing Inc.</h2>
+        <p>121 Bridge Street<br>Woodstock, NB E7M 5Y7</p>
+        <p>A non-profit seniors' residence on the Saint John River.</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p>Steven Brewer</p>
+        <p><a href="tel:+15062454665">(506) 245-4665</a></p>
+        <p><a href="mailto:woodstockmasonichousing@gmail.com">woodstockmasonichousing@gmail.com</a></p>
+      </div>
+      <div>
+        <h2>For residents</h2>
+        <ul>
+          <li><a href="assets/docs/tenant-handbook.pdf">Tenant Handbook (PDF)</a></li>
+          <li><a href="rent.html">Rent &amp; common questions</a></li>
+          <li><a href="apply.html">Application</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="footer-note">© Woodstock Masonic Housing Inc. The 2021 Tenant Handbook still lists earlier phone numbers. For a current question, call Steven Brewer.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
